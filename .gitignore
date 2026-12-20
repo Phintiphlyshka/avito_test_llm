@@ -1,0 +1,5 @@
+*.csv
+qwen_avito_lora/
+qwen_avito_lora_final/
+.ipynb_checkpoints/
+__pycache__/
